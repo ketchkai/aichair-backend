@@ -1,6 +1,6 @@
 # aichair-backend
 
-backend for collecting access barrier reports around Western Washington University, with a demo frontend for viewing and adding them
+Backend for collecting access barrier reports around Western Washington University, with a demo frontend for viewing and adding them
 
 ## stack
 
