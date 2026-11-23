@@ -1,0 +1,61 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "AB",
+          "length": 100
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [0, 1],
+            [1, 1]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "AC",
+          "length": 100
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [0, 1],
+            [0, 0]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "BD",
+          "length": 100
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [1, 1],
+            [1, 0]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "CD",
+          "length": 100
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [0, 0],
+            [1, 0]
+          ]
+        }
+      }
+    ]
+  }

@@ -23,7 +23,7 @@ docker compose up --build -d
 curl http://localhost/health    # {"status":"ok"}
 ```
 
-then open `http://localhost` in a browser. on first start the database is created from `db/schema.sql`
+Then open `http://localhost` in a browser. on first start the database is created from `db/schema.sql`
 and loaded with 127 survey reports from `db/seed.sql`. these only run on an empty database, so after
 changing either one, reset with `docker compose down -v` and start again.
 
