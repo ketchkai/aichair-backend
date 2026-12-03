@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2204791 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+  <!-- stub_data for testing unweaver: 9 walkable ways (7 footways, 2 steps) on the WWU campus, all connected.
+     from https://api.openstreetmap.org/api/0.6/map?bbox=-122.4868,48.7338,-122.4860,48.7343 on 2026-12-03,
+     which had 10 walkable ways. dropped steps 1195937919 (a dead end) to stay under 10, plus everything
+     that isn't one of the ways or their nodes, and the user/uid/changeset attributes.
+     (c) OpenStreetMap contributors, ODbL -->
+  <node id="441366167" visible="true" version="3" timestamp="2023-08-07T22:57:59Z" lat="48.7349216" lon="-122.4861110" />
+  <node id="441366277" visible="true" version="4" timestamp="2023-08-07T22:57:59Z" lat="48.7345851" lon="-122.4863658" />
+  <node id="441366290" visible="true" version="2" timestamp="2023-08-07T22:57:59Z" lat="48.7347960" lon="-122.4863613" />
+  <node id="11093039283" visible="true" version="2" timestamp="2023-08-07T22:57:59Z" lat="48.7342815" lon="-122.4865049" />
+  <node id="11098408508" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7341587" lon="-122.4863750" />
+  <node id="11098408509" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7340875" lon="-122.4865078" />
+  <node id="11098408510" visible="true" version="3" timestamp="2023-09-21T04:27:12Z" lat="48.7336930" lon="-122.4866364" />
+  <node id="11098408512" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7341168" lon="-122.4862453" />
+  <node id="11098408513" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7342069" lon="-122.4859731" />
+  <node id="11098408524" visible="true" version="3" timestamp="2023-09-21T04:27:12Z" lat="48.7338496" lon="-122.4867200" />
+  <node id="11098408525" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7339513" lon="-122.4862860" />
+  <node id="11098408526" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7339442" lon="-122.4859789" />
+  <node id="11098408578" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7342802" lon="-122.4863724" />
+  <node id="11098408580" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7343110" lon="-122.4866595" />
+  <node id="11098408581" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7342956" lon="-122.4866593" />
+  <node id="11098408589" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7342853" lon="-122.4865456" />
+  <node id="11098408590" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7342904" lon="-122.4866025" />
+  <node id="11098408594" visible="true" version="1" timestamp="2023-08-07T22:57:59Z" lat="48.7342810" lon="-122.4864528" />
+  <node id="11206846908" visible="true" version="1" timestamp="2023-09-21T04:27:12Z" lat="48.7337575" lon="-122.4866342" />
+  <node id="11206846909" visible="true" version="1" timestamp="2023-09-21T04:27:12Z" lat="48.7338477" lon="-122.4866279" />
+  <way id="1195937883" visible="true" version="4" timestamp="2026-10-05T05:44:54Z">
+    <nd ref="441366167" />
+    <nd ref="441366290" />
+    <nd ref="441366277" />
+    <nd ref="11098408578" />
+    <nd ref="11098408508" />
+    <nd ref="11098408509" />
+    <nd ref="11206846909" />
+    <nd ref="11206846908" />
+    <nd ref="11098408510" />
+    <tag k="highway" v="footway" />
+    <tag k="lit" v="yes" />
+    <tag k="surface" v="paving_stones" />
+  </way>
+  <way id="1195937884" visible="true" version="2" timestamp="2023-08-20T04:41:47Z">
+    <nd ref="11098408508" />
+    <nd ref="11098408512" />
+    <nd ref="11098408513" />
+    <tag k="highway" v="footway" />
+    <tag k="surface" v="paving_stones" />
+  </way>
+  <way id="1195937888" visible="true" version="3" timestamp="2023-09-21T04:27:12Z">
+    <nd ref="11098408512" />
+    <nd ref="11098408525" />
+    <nd ref="11206846908" />
+    <tag k="highway" v="footway" />
+    <tag k="surface" v="paving_stones" />
+  </way>
+  <way id="1195937889" visible="true" version="2" timestamp="2023-09-07T02:37:17Z">
+    <nd ref="11098408525" />
+    <nd ref="11098408526" />
+    <tag k="highway" v="footway" />
+    <tag k="surface" v="paving_stones" />
+  </way>
+  <way id="1195937905" visible="true" version="3" timestamp="2026-10-05T05:46:06Z">
+    <nd ref="11098408578" />
+    <nd ref="11098408594" />
+    <nd ref="11093039283" />
+    <nd ref="11098408589" />
+    <tag k="highway" v="footway" />
+    <tag k="lit" v="yes" />
+    <tag k="surface" v="paving_stones" />
+  </way>
+  <way id="1195937906" visible="true" version="2" timestamp="2023-08-20T04:54:22Z">
+    <nd ref="11098408581" />
+    <nd ref="11098408580" />
+    <tag k="highway" v="footway" />
+    <tag k="surface" v="concrete" />
+  </way>
+  <way id="1195937914" visible="true" version="7" timestamp="2023-08-20T04:54:23Z">
+    <nd ref="11098408589" />
+    <nd ref="11098408590" />
+    <tag k="handrail" v="yes" />
+    <tag k="highway" v="steps" />
+    <tag k="incline" v="down" />
+    <tag k="ramp" v="no" />
+    <tag k="step_count" v="5" />
+    <tag k="surface" v="concrete" />
+    <tag k="tactile_paving" v="no" />
+  </way>
+  <way id="1195937915" visible="true" version="7" timestamp="2023-08-20T04:54:22Z">
+    <nd ref="11098408590" />
+    <nd ref="11098408581" />
+    <tag k="handrail" v="yes" />
+    <tag k="highway" v="steps" />
+    <tag k="incline" v="down" />
+    <tag k="ramp" v="no" />
+    <tag k="step_count" v="5" />
+    <tag k="surface" v="concrete" />
+    <tag k="tactile_paving" v="no" />
+  </way>
+  <way id="1195937918" visible="true" version="4" timestamp="2023-09-21T04:27:12Z">
+    <nd ref="11206846909" />
+    <nd ref="11098408524" />
+    <tag k="highway" v="footway" />
+    <tag k="surface" v="paving_stones" />
+  </way>
+</osm>
