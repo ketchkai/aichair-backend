@@ -1,4 +1,6 @@
 """
+NOTE : general overview + explanation for how to get unweaver working. 
+
 unweaver_open: builds routes on stub_data.osm with the open-source Unweaver routing engine
 (https://github.com/nbolten/unweaver)
 
@@ -12,10 +14,33 @@ build()          writes the ways as GeoJSON lines into an Unweaver project folde
 weight()         the weight of one edge, called by Unweaver for every edge during build(). a stub: its length
 shortest_path()  Unweaver snaps start and end onto the nearest edges and runs Dijkstra
 
-setup, once (Unweaver isn't on PyPI, so it comes from GitHub):
-    brew install libspatialite
-    pip install -r requirements.txt
-    pip install --no-deps https://github.com/nbolten/unweaver/archive/66352c181582d08a032a2af12dc14fd2415a7294.tar.gz
+setup, once, from this folder:
+    1. install Python 3.11. newer versions won't install the pinned Shapely and pyproj versions
+    2. install SpatiaLite, the SQLite add-on Unweaver uses for map searches (Homebrew: libspatialite,
+       Debian/Ubuntu: libsqlite3-mod-spatialite). if its mod_spatialite file isn't in /opt/homebrew/lib,
+       set the SPATIALITE_PATH environment variable to it
+    3. make a virtual environment and install the packages. Unweaver isn't on PyPI, so it comes from GitHub:
+           python3.11 -m venv .venv
+           (activate it: source .venv/bin/activate, or .venv\Scripts\activate on Windows)
+           pip install -r requirements.txt
+           pip install --no-deps https://github.com/nbolten/unweaver/archive/66352c181582d08a032a2af12dc14fd2415a7294.tar.gz
+
+then, with the virtual environment active:
+    python unweaver_open.py                                  builds the stub data and prints one route
+    python -m unittest test_unweaver -v                      runs the tests
+
+advice for future users:
+- if you get "no attribute 'enable_load_extension'", your Python can't load SQLite add-ons (the Mac's
+  built-in python3 is one of these). install Python another way, for example with Homebrew or pyenv
+- weight() is where the real weight function goes. it's called once per edge during build(), and the
+  result is saved, so after changing it, run build() again
+- build() writes to the project folder it's given (graph.gpkg plus layers/paths.geojson), overwriting
+  what's there
+- the graph only has nodes where lines end or meet, so it has 15 nodes, not the stub's 20 OSM nodes
+- a start or end point more than 30 m from every path gives "InvalidWaypoint"
+- Unweaver has bugs this file works around: in shortest_path() and join_on_same_edge(), the cost of an edge
+  cut at the start or end point, and a start and end on the same edge. G.edges(data=True) also crashes on
+  Unweaver's graph, so use G.iter_edges()
 """
 
 import collections
